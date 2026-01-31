@@ -1,0 +1,9 @@
+/guidelines/
+/node_modules/
+/src/
+/ATTRIBUTIONS.md
+/index.html
+/package.json
+/package-lock.json
+/postcss.config.mjs
+/vite.config.ts
